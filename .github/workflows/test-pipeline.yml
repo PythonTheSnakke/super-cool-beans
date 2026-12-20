@@ -17,3 +17,14 @@ jobs:
 
       - name: Run explainer script
         run: python sector-explainer/scripts/generate_script.py
+
+      - name: Generate free voiceover
+        run: |
+          pip install edge-tts
+          python sector-explainer/scripts/make_voiceover.py
+
+      - name: Upload voiceover artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: explainer-voiceover
+          path: voiceover.mp3
