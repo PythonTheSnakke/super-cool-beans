@@ -2,15 +2,6 @@ name: Test Video Pipeline
 
 on:
   workflow_dispatch:
-    inputs:
-      sector:
-        description: 'Which sector to run'
-        required: true
-        default: 'explainer'
-        type: choice
-        options:
-          - explainer
-          - blocky-3d
 
 jobs:
   run-test:
@@ -19,5 +10,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Print selected sector
-        run: echo "Running pipeline for sector: ${{ inputs.sector }}"
+      - name: Print test message
+        run: echo "GitHub Actions is working!"
