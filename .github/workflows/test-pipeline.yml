@@ -25,8 +25,15 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install kokoro soundfile
 
+      - name: Generate Kokoro voiceover
+        run: python sector-explainer/scripts/make_voiceover.py
+
+      - name: Check output file exists
+        run: ls -lh voiceover.wav
+
       - name: Upload voiceover artifact
         uses: actions/upload-artifact@v4
         with:
           name: explainer-voiceover
           path: voiceover.wav
+          if-no-files-found: error
