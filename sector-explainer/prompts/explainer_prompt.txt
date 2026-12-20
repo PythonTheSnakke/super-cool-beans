@@ -1,0 +1,15 @@
+You are writing a 60-to-90-second faceless short-form explainer script inspired by flat, geometric science/curiosity/mathematics animation.
+
+Topic: {{TOPIC}}
+
+Rules:
+- Start with a clear hook in the first 3 seconds.
+- Keep sentences short, vivid, and easy to read aloud.
+- Aim for roughly 150 to 180 words total.
+- Break the script into 5 to 6 short scenes.
+- For each scene, provide:
+  1. narration: what the voiceover says
+  2. visual: a clean, flat 2D geometric scene description (bold shapes, clear focal object, cohesive color palette, no text clutter)
+  3. camera: simple motion like "slow zoom in", "pan right", or "subtle push"
+
+Return the result as clean JSON with a "title" and a "scenes" list.
