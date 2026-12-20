@@ -10,5 +10,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Print test message
-        run: echo "GitHub Actions is working!"
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run explainer script
+        run: python sector-explainer/scripts/generate_script.py
