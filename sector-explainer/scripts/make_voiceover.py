@@ -2,7 +2,7 @@ import asyncio
 import edge_tts
 
 TEXT = "Why do cats purr? Scientists still debate the exact trick behind that cozy rumble."
-VOICE = "en-US-AriaNeural"
+VOICE = "en-US-AndrewMultilingualNeural"
 OUTPUT_FILE = "voiceover.mp3"
 
 
