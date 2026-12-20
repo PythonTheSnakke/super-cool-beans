@@ -18,10 +18,12 @@ jobs:
       - name: Run explainer script
         run: python sector-explainer/scripts/generate_script.py
 
-      - name: Generate free voiceover
+      - name: Install Kokoro dependencies
         run: |
-          pip install edge-tts
-          python sector-explainer/scripts/make_voiceover.py
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng
+          python -m pip install --upgrade pip
+          python -m pip install kokoro soundfile
 
       - name: Upload voiceover artifact
         uses: actions/upload-artifact@v4
