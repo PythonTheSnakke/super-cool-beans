@@ -23,7 +23,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y espeak-ng
           python -m pip install --upgrade pip
-          python -m pip install kokoro soundfile
+          python -m pip install torch kokoro soundfile
 
       - name: Generate Kokoro voiceover
         run: python sector-explainer/scripts/make_voiceover.py
